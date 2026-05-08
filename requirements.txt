@@ -1,0 +1,24 @@
+# ── Core Framework ───────────────────────────────────────────────────────────
+flask>=3.0.0              # Web framework
+
+# ── PDF Extraction ────────────────────────────────────────────────────────────
+pypdf>=4.0.0              # Extract text from PDF files
+                          # Successor to PyPDF2 — actively maintained
+
+# ── Claude AI (Anthropic SDK) ─────────────────────────────────────────────────
+anthropic>=0.25.0         # Official Python client for Claude API
+                          # Only needed when USE_MOCK_LLM=false
+
+# ── File Handling ─────────────────────────────────────────────────────────────
+werkzeug>=3.0.0           # Included with Flask; listed for clarity
+                          # Provides secure_filename() and other utilities
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0      # Loads .env file into os.environ at startup
+                          # Usage: from dotenv import load_dotenv; load_dotenv()
+
+# ── Future additions (uncomment when needed) ──────────────────────────────────
+# python-docx>=1.1.0      # Extract text from .docx Word files
+# openpyxl>=3.1.0         # Extract text from .xlsx Excel files
+# fuzzywuzzy>=0.18.0      # Fuzzy string matching for smarter deduplication
+# python-Levenshtein      # Optional: speeds up fuzzywuzzy
